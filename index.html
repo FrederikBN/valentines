@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="da">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vil du være min Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Pacifico&display=swap"
+        rel="stylesheet">
+    <!-- Canvas Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Password Screen -->
+        <div id="password-screen">
+            <h2 class="password-title">Indtast kodeord:</h2>
+            <div class="password-inputs">
+                <input type="text" maxlength="1" class="pass-input">
+                <input type="text" maxlength="1" class="pass-input">
+                <input type="text" maxlength="1" class="pass-input">
+                <input type="text" maxlength="1" class="pass-input">
+                <input type="text" maxlength="1" class="pass-input">
+            </div>
+        </div>
+
+        <!-- Main Content (Hidden initially) -->
+        <div id="main-content" style="display: none;">
+            <div class="envelope-wrapper">
+                <div id="envelope" class="envelope">
+                    <div class="front flap"></div>
+                    <div class="front pocket"></div>
+                    <div class="letter">
+                        <div class="letter-content">
+                            <h1 class="title">Vil du være min Valentine? 💖</h1>
+
+                            <div class="gif-container">
+                                <img src="images/please.gif" alt="Funny bear" class="main-image" id="mainImage">
+                            </div>
+
+                            <div class="buttons">
+                                <button id="yesBtn" class="btn btn-yes">Ja</button>
+                                <button id="noBtn" class="btn btn-no">Nej</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="heart" id="heartSeal"></div>
+            </div>
+        </div>
+
+        <!-- Celebration Screen (Hidden initially) -->
+        <div id="celebration-screen" class="hidden">
+            <div class="big-heart">
+                <!-- Rotate images back so they appear upright -->
+                <img src="images/frederik.jpeg" alt="Photo 1" class="photo photo-left">
+                <div class="plus-sign"></div>
+                <img src="images/selma.jpg" alt="Photo 2" class="photo photo-right">
+            </div>
+            <h1 class="title" style="margin-top: 2rem;">Jeg elsker dig! 💖
+            </h1>
+            <br>
+            <img src="images/fast-cat-cat-excited.gif" alt="Happy bear" class="main-image" id="mainImage">
+            Du er hermed inviteret til at spise sushi med mig d. 14. på min regning på Catch ;) 🍣
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
